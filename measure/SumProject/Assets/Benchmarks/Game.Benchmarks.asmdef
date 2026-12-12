@@ -1,0 +1,6 @@
+{
+  "name": "Game.Benchmarks",
+  "references": ["UniBench.Runtime", "SumCode"],
+  "includePlatforms": ["Editor", "WindowsStandalone64", "macOSStandalone", "iOS"],
+  "defineConstraints": ["UNIBENCH"]
+}

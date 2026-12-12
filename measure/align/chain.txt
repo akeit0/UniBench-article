@@ -1,0 +1,6 @@
+n=   100 direct SumCode_ForLoop median 0.3781 ns/element
+n=   100 via UniBench lambda    median 0.4137 ns/element
+n=  1000 direct SumCode_ForLoop median 0.2861 ns/element
+n=  1000 via UniBench lambda    median 0.3253 ns/element
+n=100000 direct SumCode_ForLoop median 0.2754 ns/element
+n=100000 via UniBench lambda    median 0.2758 ns/element

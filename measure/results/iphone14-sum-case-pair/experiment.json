@@ -1,0 +1,104 @@
+{
+  "schema": 2,
+  "suite": false,
+  "baselineRevision": "1e8fa1f35cb224fa9637619855f3426eadc3facc",
+  "candidateRevision": "1e8fa1f35cb224fa9637619855f3426eadc3facc",
+  "settings": {
+    "blocks": 40,
+    "timeoutSeconds": 60,
+    "cooldownMs": 0,
+    "headless": false,
+    "affinity": "unavailable",
+    "profile": {
+      "targetMs": 10,
+      "warmupBatches": 8,
+      "warmupMs": 500,
+      "measuredBatches": 20,
+      "trackedMemory": false,
+      "warmupFrames": 120,
+      "frames": 600,
+      "operations": 10
+    },
+    "gate": {
+      "thresholdPercent": 5,
+      "confidence": 0.95,
+      "familySize": 1,
+      "allowChange": "",
+      "method": "sign"
+    }
+  },
+  "cases": [
+    {
+      "id": "Sum.ForLoop(Length=100000)",
+      "seed": 1415,
+      "order": "ABBAABAAABABBAABBBBAAABABABBBAAAABABBABB",
+      "baseline": {
+        "build": {
+          "buildGuid": "e4652a14cf3d44a8b37cf0c9dc22f239",
+          "unity": "6000.6.11f1",
+          "backend": "il2cpp",
+          "platform": "IPhonePlayer",
+          "development": false,
+          "scripts": "release",
+          "burst": "enabled",
+          "settings": {
+            "il2cppCompilerConfiguration": "Release",
+            "il2cppCodeGeneration": "OptimizeSpeed",
+            "managedStrippingLevel": "Minimal",
+            "incrementalGc": "enabled",
+            "burstSafetyChecks": "disabled"
+          }
+        },
+        "work": {
+          "parameters": "Length=100000",
+          "kind": "batch",
+          "scope": "",
+          "unit": "element",
+          "operationsPerInvocation": 100000,
+          "fixtureMode": "per-launch",
+          "inputId": "sha256:caab358d97c743cce14ba8034e98d13a9975a978a0c9f106051655e476bed58d",
+          "validationRule": "equals:System.Int64:-288708",
+          "profilerEnabled": false,
+          "jobWorkers": 5,
+          "simulatedDeltaTime": null,
+          "completion": null,
+          "loadingPriority": null
+        }
+      },
+      "candidate": {
+        "build": {
+          "buildGuid": "e4652a14cf3d44a8b37cf0c9dc22f239",
+          "unity": "6000.6.11f1",
+          "backend": "il2cpp",
+          "platform": "IPhonePlayer",
+          "development": false,
+          "scripts": "release",
+          "burst": "enabled",
+          "settings": {
+            "il2cppCompilerConfiguration": "Release",
+            "il2cppCodeGeneration": "OptimizeSpeed",
+            "managedStrippingLevel": "Minimal",
+            "incrementalGc": "enabled",
+            "burstSafetyChecks": "disabled"
+          }
+        },
+        "work": {
+          "parameters": "Length=100000",
+          "kind": "batch",
+          "scope": "",
+          "unit": "element",
+          "operationsPerInvocation": 100000,
+          "fixtureMode": "per-launch",
+          "inputId": "sha256:caab358d97c743cce14ba8034e98d13a9975a978a0c9f106051655e476bed58d",
+          "validationRule": "equals:System.Int64:-288708",
+          "profilerEnabled": false,
+          "jobWorkers": 5,
+          "simulatedDeltaTime": null,
+          "completion": null,
+          "loadingPriority": null
+        }
+      },
+      "candidateId": "Sum.Foreach(Length=100000)"
+    }
+  ]
+}

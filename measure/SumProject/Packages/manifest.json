@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "com.akeit0.unibench": "https://github.com/akeit0/UniBench.git?path=Packages/com.akeit0.unibench#v0.2.0",
+    "com.unity.test-framework": "1.6.0",
+    "com.unity.test-framework.performance": "3.2.1"
+  }
+}

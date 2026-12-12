@@ -1,0 +1,199 @@
+{
+  "type": "comparison",
+  "schema": 14,
+  "verdict": "regression",
+  "reason": "The entire interval exceeds the practical slowdown threshold.",
+  "metric": "steady-state-batch-ns-per-operation",
+  "caseId": "test/managed-variant",
+  "unit": "ns/operation",
+  "baseline": {
+    "path": "C:\\Users\\user\\UniBench\\artifacts\\managed-variant-gbfhsdo5\\live-compare-vcqi3cbi\\compare-4bb82ac4abac4f528ba237046a57532d\\baseline\\run.json",
+    "launches": {
+      "planned": 6,
+      "attempted": 6,
+      "failed": 0,
+      "failureRate": 0
+    },
+    "unit": "ns/operation",
+    "median": 2.1384716033935547,
+    "conditions": {
+      "metric": "steady-state-batch-ns-per-operation",
+      "case": "test/managed-variant",
+      "timeoutSeconds": "60",
+      "cooldownMs": "0",
+      "affinity": "all",
+      "backend": "mono",
+      "unity": "6000.6.11f1",
+      "buildGuid": "d4b92a9e8bc04795a685a80389696bb6",
+      "development": "False",
+      "scripts": "release",
+      "platform": "WindowsPlayer",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+      "burst": "enabled",
+      "il2cppCompilerConfiguration": "not-applicable",
+      "il2cppCodeGeneration": "not-applicable",
+      "managedCodeVariant": "Release",
+      "managedStrippingLevel": "Disabled",
+      "incrementalGc": "enabled",
+      "burstSafetyChecks": "disabled",
+      "hostOs": "Microsoft Windows 10.0.26300",
+      "hostArchitecture": "X64",
+      "headless": "True",
+      "parameters": "",
+      "unit": "operation",
+      "operationsPerInvocation": "1",
+      "kind": "batch",
+      "scope": "",
+      "fixtureMode": "none",
+      "targetMs": "2",
+      "warmupBatches": "8",
+      "warmupMs": "10",
+      "measuredBatches": "3",
+      "profilerEnabled": "False",
+      "jobWorkers": "23"
+    },
+    "warnings": [
+      "Launch 1: [empty harness is 100% of the measurement]",
+      "Launch 2: [empty harness is 100% of the measurement]",
+      "Launch 3: [empty harness is 103% of the measurement]",
+      "Launch 4: [empty harness is 101% of the measurement]",
+      "Launch 5: [empty harness is 87% of the measurement]",
+      "Launch 6: [empty harness is 105% of the measurement]"
+    ],
+    "collector": {
+      "version": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "commit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "worktree": "dirty",
+      "moduleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d"
+    },
+    "provenance": {
+      "benchmarkCommit": "",
+      "benchmarkWorktree": "unknown",
+      "builderVersion": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "builderCommit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "builderWorktree": "dirty",
+      "builderModuleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d",
+      "benchmarkChanges": "",
+      "packageSources": "",
+      "stagedInputs": "sha256:7cce542c7bd8eac3be694a499074b33ea47686a698b29d967c499302d6c35f62"
+    }
+  },
+  "candidate": {
+    "path": "C:\\Users\\user\\UniBench\\artifacts\\managed-variant-gbfhsdo5\\live-compare-vcqi3cbi\\compare-4bb82ac4abac4f528ba237046a57532d\\candidate\\run.json",
+    "launches": {
+      "planned": 6,
+      "attempted": 6,
+      "failed": 0,
+      "failureRate": 0
+    },
+    "unit": "ns/operation",
+    "median": 113.4918212890625,
+    "conditions": {
+      "metric": "steady-state-batch-ns-per-operation",
+      "case": "test/managed-variant",
+      "timeoutSeconds": "60",
+      "cooldownMs": "0",
+      "affinity": "all",
+      "backend": "mono",
+      "unity": "6000.6.11f1",
+      "buildGuid": "3bfbf9c9c5fc4e9f9107542c949caeb5",
+      "development": "False",
+      "scripts": "release",
+      "platform": "WindowsPlayer",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+      "burst": "enabled",
+      "il2cppCompilerConfiguration": "not-applicable",
+      "il2cppCodeGeneration": "not-applicable",
+      "managedCodeVariant": "Checked",
+      "managedStrippingLevel": "Disabled",
+      "incrementalGc": "enabled",
+      "burstSafetyChecks": "disabled",
+      "hostOs": "Microsoft Windows 10.0.26300",
+      "hostArchitecture": "X64",
+      "headless": "True",
+      "parameters": "",
+      "unit": "operation",
+      "operationsPerInvocation": "1",
+      "kind": "batch",
+      "scope": "",
+      "fixtureMode": "none",
+      "targetMs": "2",
+      "warmupBatches": "8",
+      "warmupMs": "10",
+      "measuredBatches": "3",
+      "profilerEnabled": "False",
+      "jobWorkers": "23"
+    },
+    "warnings": [
+      "Launch 1: [90 gen0 collections in 3/3 batches]",
+      "Launch 2: [90 gen0 collections in 3/3 batches]",
+      "Launch 3: [90 gen0 collections in 3/3 batches]",
+      "Launch 4: [45 gen0 collections in 3/3 batches]",
+      "Launch 5: [90 gen0 collections in 3/3 batches]",
+      "Launch 6: [45 gen0 collections in 3/3 batches]"
+    ],
+    "collector": {
+      "version": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "commit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "worktree": "dirty",
+      "moduleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d"
+    },
+    "provenance": {
+      "benchmarkCommit": "",
+      "benchmarkWorktree": "unknown",
+      "builderVersion": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "builderCommit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+      "builderWorktree": "dirty",
+      "builderModuleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d",
+      "benchmarkChanges": "",
+      "packageSources": "",
+      "stagedInputs": "sha256:4f7dd94f81d0ad6456a8e5e87b7d293716026ac11728a6edd6e4a8fc41060a6b"
+    }
+  },
+  "gate": {
+    "thresholdPercent": 5,
+    "confidence": 0.8,
+    "familySize": 1,
+    "allowChange": "managedCodeVariant"
+  },
+  "experiment": "4bb82ac4-abac-4f52-8ba2-37046a57532d",
+  "differences": [
+    {
+      "dimension": "buildGuid",
+      "baseline": "d4b92a9e8bc04795a685a80389696bb6",
+      "candidate": "3bfbf9c9c5fc4e9f9107542c949caeb5",
+      "disposition": "build identity"
+    },
+    {
+      "dimension": "managedCodeVariant",
+      "baseline": "Release",
+      "candidate": "Checked",
+      "disposition": "declared change"
+    }
+  ],
+  "effectRatio": 53.29079741321776,
+  "interval": {
+    "lower": 30.217977737124432,
+    "upper": 95.77867631410939,
+    "lowerRank": 1,
+    "coverage": 0.96875
+  },
+  "pairChanges": {
+    "count": 6,
+    "minPercent": 2921.7977737124434,
+    "maxPercent": 9477.86763141094,
+    "medianAbsolutePercent": 5240.834846703903
+  },
+  "stability": {
+    "baselineDriftPercent": 16.75688738521024,
+    "candidateDriftPercent": 36.002438213454504,
+    "abChangePercent": 4323.889651187983,
+    "baChangePercent": 6402.264354017467,
+    "abBlocks": 3,
+    "baBlocks": 3,
+    "caveats": [
+      "Session drift: arm medians moved \u002B16.76% (baseline) and \u002B36.00% (candidate) from the first to the last 3 blocks. Adjacent pairing can reduce the impact on the ratio. Inspect --timeline before comparing arm medians across sessions."
+    ]
+  },
+  "changePercent": 5229.079741321776
+}

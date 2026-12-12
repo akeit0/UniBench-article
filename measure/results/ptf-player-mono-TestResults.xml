@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="6" result="Passed" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="4.9192454">
+  <test-suite type="TestSuite" id="1000" name="SumProject" fullname="SumProject" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:56Z" duration="4.919245" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties><property name="platform" value="PlayMode"></property></properties><test-suite type="Assembly" id="1011" name="SumPerfTests.dll" fullname="C:/Users/user/articles/UniBench-article/measure/SumProject/Temp/UnityTempFile-6bd9ce099eeab074fa1bd0ed36b5229f/PlayerWithTests/PlayerWithTests_Data/Managed/SumPerfTests.dll" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:56Z" duration="4.911239" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties><property name="_PID" value="27352"></property><property name="_APPDOMAIN" value="Unity Root Domain"></property><property name="platform" value="PlayMode"></property><property name="EditorOnly" value="False"></property></properties><test-suite type="TestSuite" id="1012" name="SumBench" fullname="SumBench" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:56Z" duration="4.903712" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties></properties><test-suite type="TestSuite" id="1013" name="Tests" fullname="SumBench.Tests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:56Z" duration="4.886795" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties></properties><test-suite type="TestFixture" id="1001" name="SumPerfTests" fullname="SumBench.Tests.SumPerfTests" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:56Z" duration="4.869107" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties></properties><test-suite type="ParameterizedMethod" id="1007" name="Foreach" fullname="SumBench.Tests.SumPerfTests.Foreach" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:53Z" duration="1.442695" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+<properties><property name="Category" value="Performance"></property></properties><test-case id="1005" name="Foreach(1000)" fullname="SumBench.Tests.SumPerfTests.Foreach(1000)" methodname="Foreach" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="1470241705" result="Passed" start-time="2026-12-10 08:02:51Z" end-time="2026-12-10 08:02:52Z" duration="0.254120" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.00 ms
+First samples:	▇█▃▆▄▅▅▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0004666300000000007,0.0004671099999999996,0.00046422999999999777,0.0004656099999999981,0.00046430999999999757,0.0004655200000000008,0.00046544000000000094,0.0004664699999999982,0.0004626600000000025],"Min":0.0004626600000000025,"Max":0.0004671099999999996,"Median":0.0004655200000000008,"Average":0.00046533111111111074,"StandardDeviation":0.0000013192543722741913,"Sum":0.0041879799999999969}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.3.28f1","Branch":"6000.3/respin/6000.3.28f1-21f78c3e21d1","Changeset":"8f082d2fe476","Date":1793367586},"Dependencies":["com.akeit0.unibench@0.1.0","com.unity.test-framework@1.6.0","com.unity.test-framework.performance@3.2.1","com.unity.modules.jsonserialize@1.0.0","com.unity.ext.nunit@2.0.5","com.unity.modules.imgui@1.0.0"],"Results":[]}
+</output></test-case><test-case id="1006" name="Foreach(100000)" fullname="SumBench.Tests.SumPerfTests.Foreach(100000)" methodname="Foreach" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="118018279" result="Passed" start-time="2026-12-10 08:02:52Z" end-time="2026-12-10 08:02:53Z" duration="1.169811" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.05 ms
+Median:		0.05 ms
+Max:		0.05 ms
+Avg:		0.05 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.42 ms
+First samples:	▅▁▁▁▁▇█▄▂
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Foreach(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Foreach","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0470230626450116,0.04600459396751741,0.04599721577726219,0.04596737819025523,0.04593883990719257,0.04782524361948956,0.04805359628770304,0.046729976798143887,0.04612185614849194],"Min":0.04593883990719257,"Max":0.04805359628770304,"Median":0.04612185614849194,"Average":0.04662908481567417,"StandardDeviation":0.0007878415276195953,"Sum":0.41966176334106755}]}
+</output></test-case></test-suite><test-suite type="ParameterizedMethod" id="1004" name="ForLoop" fullname="SumBench.Tests.SumPerfTests.ForLoop" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-10 08:02:53Z" end-time="2026-12-10 08:02:54Z" duration="1.547021" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+<properties><property name="Category" value="Performance"></property></properties><test-case id="1002" name="ForLoop(1000)" fullname="SumBench.Tests.SumPerfTests.ForLoop(1000)" methodname="ForLoop" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="558205092" result="Passed" start-time="2026-12-10 08:02:53Z" end-time="2026-12-10 08:02:53Z" duration="0.299143" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.00 ms
+Median:		0.00 ms
+Max:		0.00 ms
+Avg:		0.00 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.01 ms
+First samples:	▄▁▂▁█▂█▅▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.0005930300000000017,0.0005891799999999989,0.000589500000000001,0.0005885199999999997,0.0005996500000000026,0.0005895500000000027,0.0006001699999999971,0.0005948700000000031,0.0005973599999999976],"Min":0.0005885199999999997,"Max":0.0006001699999999971,"Median":0.0005930300000000017,"Average":0.0005935366666666672,"StandardDeviation":0.0000044015401344928679,"Sum":0.005341830000000005}]}
+</output></test-case><test-case id="1003" name="ForLoop(100000)" fullname="SumBench.Tests.SumPerfTests.ForLoop(100000)" methodname="ForLoop" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="1606868292" result="Passed" start-time="2026-12-10 08:02:53Z" end-time="2026-12-10 08:02:54Z" duration="1.241462" asserts="0">Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		0.00 
+Median:		0.00 
+Max:		0.00 
+Avg:		0.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		0.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.06 ms
+Median:		0.06 ms
+Max:		0.06 ms
+Avg:		0.06 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.54 ms
+First samples:	▆▄▁█▆▆▅▃▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.ForLoop(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"ForLoop","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Min":0.0,"Max":0.0,"Median":0.0,"Average":0.0,"StandardDeviation":0.0,"Sum":0.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.06073946587537092,0.06019091988130563,0.0594893768545994,0.061295430267062359,0.06074896142433239,0.06079210682492583,0.06040961424332346,0.059836973293768528,0.05937204747774491],"Min":0.05937204747774491,"Max":0.061295430267062359,"Median":0.06040961424332346,"Average":0.06031943290471483,"StandardDeviation":0.0006129039867296308,"Sum":0.5428748961424335}]}
+</output></test-case></test-suite><test-suite type="ParameterizedMethod" id="1010" name="Linq" fullname="SumBench.Tests.SumPerfTests.Linq" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-10 08:02:54Z" end-time="2026-12-10 08:02:56Z" duration="1.862412" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties><property name="Category" value="Performance"></property></properties><test-case id="1008" name="Linq(1000)" fullname="SumBench.Tests.SumPerfTests.Linq(1000)" methodname="Linq" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="640964813" result="Passed" start-time="2026-12-10 08:02:54Z" end-time="2026-12-10 08:02:55Z" duration="0.734203" asserts="0">Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		0.06 ms
+First samples:	█▅▅▇▃▂█▇▁
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(1000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.006448570000000001,0.006383390000000003,0.0063895299999999969,0.006423230000000001,0.006344400000000002,0.006317629999999997,0.0064385199999999948,0.006429169999999999,0.006298630000000003],"Min":0.006298630000000003,"Max":0.006448570000000001,"Median":0.0063895299999999969,"Average":0.006385896666666667,"StandardDeviation":0.000051619104775050976,"Sum":0.05747307}]}
+</output></test-case><test-case id="1009" name="Linq(100000)" fullname="SumBench.Tests.SumPerfTests.Linq(100000)" methodname="Linq" classname="SumBench.Tests.SumPerfTests" runstate="Runnable" seed="4699365" result="Passed" start-time="2026-12-10 08:02:55Z" end-time="2026-12-10 08:02:56Z" duration="1.119134" asserts="0">Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+<properties><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	9
+Sum:		9.00 
+First samples:	▁▁▁▁▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.61 ms
+Median:		0.62 ms
+Max:		0.63 ms
+Avg:		0.62 ms
+StdDev:		0.00 ms
+SampleCount:	9
+Sum:		5.58 ms
+First samples:	▅▅▆█▃▁▄▂▄
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"SumBench.Tests.SumPerfTests.Linq(100000)","ClassName":"SumBench.Tests.SumPerfTests","MethodName":"Linq","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":9.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.621208176100629,0.6211094339622644,0.6228238993710692,0.6267044025157234,0.6177597484276729,0.614994339622642,0.6194069182389934,0.6170308176100627,0.6204830188679243],"Min":0.614994339622642,"Max":0.6267044025157234,"Median":0.6204830188679243,"Average":0.6201689727463313,"StandardDeviation":0.003246082220564475,"Sum":5.581520754716982}]}
+</output></test-case></test-suite></test-suite></test-suite></test-suite></test-suite></test-suite>
+</test-run>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="1" result="Passed" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="0001-01-01 00:00:00Z" end-time="0001-01-01 00:00:00Z" duration="0.0998527">
+  <test-suite type="TestSuite" id="1000" name="Project" fullname="Project" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-11 09:07:25Z" end-time="2026-12-11 09:07:25Z" duration="0.099853" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">VariantProbe unity=6000.6.11f1 platform=WindowsPlayer development=True disableOptimizations=False flags=instrumentation checks assertions profiler
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	5
+Sum:		5.00 
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	5
+Sum:		0.04 ms
+First samples:	█▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"ManagedVariantProbe.CheckedAllocation","ClassName":"ManagedVariantProbe","MethodName":"CheckedAllocation","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":5.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.008500000000000174,0.008199999999999985,0.008099999999999774,0.007500000000000284,0.00820000000000043],"Min":0.007500000000000284,"Max":0.008500000000000174,"Median":0.008199999999999985,"Average":0.00810000000000013,"StandardDeviation":0.0003286335345030635,"Sum":0.04050000000000065}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"UnityGraphicsKernel":false,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.6.11f1","Branch":"6000.6/staging","Changeset":"34837772f4f8","Date":1794989786},"Dependencies":["com.unity.ext.nunit@2.1.0","com.unity.modules.animation@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.nuget.mono-cecil@1.11.6","com.unity.nuget.newtonsoft-json@3.2.2","com.unity.pipeline@1.1.0","com.unity.test-framework.performance@6.6.0","com.unity.test-framework@1.8.0"],"Results":[]}
+<properties><property name="platform" value="PlayMode"></property></properties><test-suite type="Assembly" id="1005" name="VariantTests.dll" fullname="C:/Users/user/UniBench/artifacts/variant-ptf-3b627f09/Project/Temp/UnityTempFile-44aecd3a4d7d9954d98223fc4f89e7c0/PlayerWithTests/PlayerWithTests_Data/Managed/VariantTests.dll" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-11 09:07:25Z" end-time="2026-12-11 09:07:25Z" duration="0.073742" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">VariantProbe unity=6000.6.11f1 platform=WindowsPlayer development=True disableOptimizations=False flags=instrumentation checks assertions profiler
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	5
+Sum:		5.00 
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	5
+Sum:		0.04 ms
+First samples:	█▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"ManagedVariantProbe.CheckedAllocation","ClassName":"ManagedVariantProbe","MethodName":"CheckedAllocation","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":5.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.008500000000000174,0.008199999999999985,0.008099999999999774,0.007500000000000284,0.00820000000000043],"Min":0.007500000000000284,"Max":0.008500000000000174,"Median":0.008199999999999985,"Average":0.00810000000000013,"StandardDeviation":0.0003286335345030635,"Sum":0.04050000000000065}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"UnityGraphicsKernel":false,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.6.11f1","Branch":"6000.6/staging","Changeset":"34837772f4f8","Date":1794989786},"Dependencies":["com.unity.ext.nunit@2.1.0","com.unity.modules.animation@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.nuget.mono-cecil@1.11.6","com.unity.nuget.newtonsoft-json@3.2.2","com.unity.pipeline@1.1.0","com.unity.test-framework.performance@6.6.0","com.unity.test-framework@1.8.0"],"Results":[]}
+<properties><property name="_PID" value="37376"></property><property name="_APPDOMAIN" value="Unity Root Domain"></property><property name="platform" value="PlayMode"></property><property name="EditorOnly" value="False"></property></properties><test-suite type="TestFixture" id="1003" name="ManagedVariantProbe" fullname="ManagedVariantProbe" classname="ManagedVariantProbe" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-11 09:07:25Z" end-time="2026-12-11 09:07:25Z" duration="0.061726" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">VariantProbe unity=6000.6.11f1 platform=WindowsPlayer development=True disableOptimizations=False flags=instrumentation checks assertions profiler
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	5
+Sum:		5.00 
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	5
+Sum:		0.04 ms
+First samples:	█▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"ManagedVariantProbe.CheckedAllocation","ClassName":"ManagedVariantProbe","MethodName":"CheckedAllocation","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":5.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.008500000000000174,0.008199999999999985,0.008099999999999774,0.007500000000000284,0.00820000000000043],"Min":0.007500000000000284,"Max":0.008500000000000174,"Median":0.008199999999999985,"Average":0.00810000000000013,"StandardDeviation":0.0003286335345030635,"Sum":0.04050000000000065}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"UnityGraphicsKernel":false,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.6.11f1","Branch":"6000.6/staging","Changeset":"34837772f4f8","Date":1794989786},"Dependencies":["com.unity.ext.nunit@2.1.0","com.unity.modules.animation@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.nuget.mono-cecil@1.11.6","com.unity.nuget.newtonsoft-json@3.2.2","com.unity.pipeline@1.1.0","com.unity.test-framework.performance@6.6.0","com.unity.test-framework@1.8.0"],"Results":[]}
+<properties></properties><test-case id="1004" name="CheckedAllocation" fullname="ManagedVariantProbe.CheckedAllocation" methodname="CheckedAllocation" classname="ManagedVariantProbe" runstate="Runnable" seed="214193981" result="Passed" start-time="2026-12-11 09:07:25Z" end-time="2026-12-11 09:07:25Z" duration="0.042200" asserts="0">VariantProbe unity=6000.6.11f1 platform=WindowsPlayer development=True disableOptimizations=False flags=instrumentation checks assertions profiler
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	5
+Sum:		5.00 
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	5
+Sum:		0.04 ms
+First samples:	█▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"ManagedVariantProbe.CheckedAllocation","ClassName":"ManagedVariantProbe","MethodName":"CheckedAllocation","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":5.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.008500000000000174,0.008199999999999985,0.008099999999999774,0.007500000000000284,0.00820000000000043],"Min":0.007500000000000284,"Max":0.008500000000000174,"Median":0.008199999999999985,"Average":0.00810000000000013,"StandardDeviation":0.0003286335345030635,"Sum":0.04050000000000065}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"UnityGraphicsKernel":false,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.6.11f1","Branch":"6000.6/staging","Changeset":"34837772f4f8","Date":1794989786},"Dependencies":["com.unity.ext.nunit@2.1.0","com.unity.modules.animation@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.nuget.mono-cecil@1.11.6","com.unity.nuget.newtonsoft-json@3.2.2","com.unity.pipeline@1.1.0","com.unity.test-framework.performance@6.6.0","com.unity.test-framework@1.8.0"],"Results":[]}
+<properties><property name="Category" value="Performance"></property><property name="retryIteration" value="0"></property><property name="repeatIteration" value="0"></property></properties><output>VariantProbe unity=6000.6.11f1 platform=WindowsPlayer development=True disableOptimizations=False flags=instrumentation checks assertions profiler
+Time.GC() in Undefineds
+Min:		1.00 
+Median:		1.00 
+Max:		1.00 
+Avg:		1.00 
+StdDev:		0.00 
+SampleCount:	5
+Sum:		5.00 
+First samples:	▁▁▁▁▁
+(not enough samples for histogram)
+
+Time in Milliseconds
+Min:		0.01 ms
+Median:		0.01 ms
+Max:		0.01 ms
+Avg:		0.01 ms
+StdDev:		0.00 ms
+SampleCount:	5
+Sum:		0.04 ms
+First samples:	█▆▅▁▆
+(not enough samples for histogram)
+
+
+##performancetestresult2:{"Name":"ManagedVariantProbe.CheckedAllocation","ClassName":"ManagedVariantProbe","MethodName":"CheckedAllocation","Version":"1","Categories":["Performance"],"SampleGroups":[{"Name":"Time.GC()","Unit":8,"IncreaseIsBetter":false,"Samples":[1.0,1.0,1.0,1.0,1.0],"Min":1.0,"Max":1.0,"Median":1.0,"Average":1.0,"StandardDeviation":0.0,"Sum":5.0},{"Name":"Time","Unit":2,"IncreaseIsBetter":false,"Samples":[0.008500000000000174,0.008199999999999985,0.008099999999999774,0.007500000000000284,0.00820000000000043],"Min":0.007500000000000284,"Max":0.008500000000000174,"Median":0.008199999999999985,"Average":0.00810000000000013,"StandardDeviation":0.0003286335345030635,"Sum":0.04050000000000065}]}
+##performancetestruninfo2:{"TestSuite":"Playmode","Date":0,"Player":{"Development":true,"ScreenWidth":1920,"ScreenHeight":1080,"ScreenRefreshRate":60,"Fullscreen":false,"Vsync":1,"AntiAliasing":2,"Batchmode":false,"RenderThreadingMode":"NativeGraphicsJobsSplitThreading","MtRendering":false,"GraphicsJobs":true,"UnityGraphicsKernel":false,"GpuSkinning":false,"Platform":"WindowsPlayer","ColorSpace":"Gamma","AnisotropicFiltering":"ForceEnable","BlendWeights":"Unlimited","GraphicsApi":"Direct3D12","ScriptingBackend":"Mono2x","AndroidTargetSdkVersion":"AndroidApiLevelAuto","AndroidBuildSystem":"Gradle","BuildTarget":"StandaloneWindows64","StereoRenderingPath":"MultiPass"},"Hardware":{"OperatingSystem":"Windows 11  (10.0.26300)","DeviceModel":"MV (Thirdwave Corporation)","DeviceName":"Windows-PC","ProcessorType":"13th Gen Intel(R) Core(TM) i7-13700F","ProcessorCount":24,"GraphicsDeviceName":"NVIDIA GeForce RTX 4060","SystemMemorySizeMB":32581},"Editor":{"Version":"6000.6.11f1","Branch":"6000.6/staging","Changeset":"34837772f4f8","Date":1794989786},"Dependencies":["com.unity.ext.nunit@2.1.0","com.unity.modules.animation@1.0.0","com.unity.modules.hierarchycore@1.0.0","com.unity.modules.imageconversion@1.0.0","com.unity.modules.imgui@1.0.0","com.unity.modules.jsonserialize@1.0.0","com.unity.modules.physics@1.0.0","com.unity.modules.screencapture@1.0.0","com.unity.modules.ui@1.0.0","com.unity.modules.uielements@1.0.0","com.unity.nuget.mono-cecil@1.11.6","com.unity.nuget.newtonsoft-json@3.2.2","com.unity.pipeline@1.1.0","com.unity.test-framework.performance@6.6.0","com.unity.test-framework@1.8.0"],"Results":[]}
+</output></test-case></test-suite></test-suite></test-suite>
+</test-run>

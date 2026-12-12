@@ -1,0 +1,872 @@
+{
+  "type": "steady-state-run",
+  "schema": 14,
+  "metric": "steady-state-batch-ns-per-operation",
+  "executable": "C:\\Users\\user\\UniBench\\artifacts\\managed-variant-gbfhsdo5\\Release\\build-win-x64-mono-16a0e5592591449a850f8307b619f6f2\\player\\Benchmark.exe",
+  "hostOs": "Microsoft Windows 10.0.26300",
+  "hostArchitecture": "X64",
+  "startedUtc": "2026-12-11T09:24:47.1718552\u002B00:00",
+  "caseId": "test/managed-variant",
+  "profile": {
+    "targetMs": 2,
+    "warmupBatches": 8,
+    "warmupMs": 30,
+    "measuredBatches": 5,
+    "trackedMemory": false,
+    "warmupFrames": 120,
+    "frames": 600,
+    "operations": 10
+  },
+  "launches": 1,
+  "timeoutSeconds": 60,
+  "headless": true,
+  "tool": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+  "cooldownMs": 0,
+  "affinity": "all",
+  "pairing": null,
+  "allocations": {
+    "executable": "C:\\Users\\user\\UniBench\\artifacts\\managed-variant-gbfhsdo5\\Release\\build-win-x64-mono-allocations-ed1d55e08e2345688077bc1735499ec7\\player\\Benchmark.exe",
+    "profile": {
+      "targetMs": 2,
+      "warmupBatches": 6,
+      "warmupMs": 100,
+      "measuredBatches": 5,
+      "trackedMemory": false,
+      "warmupFrames": 120,
+      "frames": 600,
+      "operations": 10
+    },
+    "launch": {
+      "index": 0,
+      "exitCode": 0,
+      "error": null,
+      "data": {
+        "timerReadTicks": [
+          12,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "targetTicks": 20000,
+        "invocations": 1048576,
+        "targetReached": true,
+        "unstable": false,
+        "allocationCounter": "frame",
+        "pilot": [
+          {
+            "invocations": 1,
+            "ticks": 215,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 44
+          },
+          {
+            "invocations": 2,
+            "ticks": 1,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 4,
+            "ticks": 0,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 8,
+            "ticks": 1,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 16,
+            "ticks": 1,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 32,
+            "ticks": 1,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 64,
+            "ticks": 2,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 128,
+            "ticks": 3,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 256,
+            "ticks": 4,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 512,
+            "ticks": 10,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1024,
+            "ticks": 19,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 2048,
+            "ticks": 41,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 4096,
+            "ticks": 81,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 8192,
+            "ticks": 161,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 16384,
+            "ticks": 322,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 32768,
+            "ticks": 580,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 65536,
+            "ticks": 1288,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 131072,
+            "ticks": 2482,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 262144,
+            "ticks": 4663,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 524288,
+            "ticks": 10302,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19990,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          }
+        ],
+        "warmup": [
+          {
+            "invocations": 1048576,
+            "ticks": 18598,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 21066,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20131,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18563,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18666,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20622,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20164,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19008,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18569,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19935,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20454,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20575,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19980,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19775,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20253,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18567,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18560,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18904,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20498,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18567,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18566,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18891,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20042,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20177,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20038,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20036,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20245,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19313,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19517,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19335,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20029,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19146,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18568,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20017,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18848,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18965,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19070,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20203,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20644,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20210,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18567,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19376,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20261,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19929,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19376,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20468,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 19938,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 21825,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20122,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18565,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20096,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          }
+        ],
+        "confirmation": [
+          {
+            "invocations": 1048576,
+            "ticks": 20784,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          }
+        ],
+        "harness": [
+          {
+            "invocations": 1048576,
+            "ticks": 19982,
+            "gen0Collections": 0,
+            "lastResult": "",
+            "resultType": "",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18824,
+            "gen0Collections": 0,
+            "lastResult": "",
+            "resultType": "",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18590,
+            "gen0Collections": 0,
+            "lastResult": "",
+            "resultType": "",
+            "allocatedBytes": 0
+          }
+        ],
+        "measured": [
+          {
+            "invocations": 1048576,
+            "ticks": 21042,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 21576,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18563,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 20213,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          },
+          {
+            "invocations": 1048576,
+            "ticks": 18571,
+            "gen0Collections": 0,
+            "lastResult": "0",
+            "resultType": "System.Int32",
+            "allocatedBytes": 0
+          }
+        ],
+        "trackedMemoryDeltaBytes": [],
+        "protocol": 12,
+        "token": "1655c2cff93c4e5bae68b55b41bd20c3",
+        "error": "",
+        "player": {
+          "unity": "6000.6.11f1",
+          "backend": "mono",
+          "buildGuid": "c3137567265642f8ab5e5bbe3acdb9e6",
+          "platform": "WindowsPlayer",
+          "cpu": "13th Gen Intel(R) Core(TM) i7-13700F",
+          "development": true,
+          "scripts": "release",
+          "burst": "enabled",
+          "provenance": {
+            "benchmarkCommit": "",
+            "benchmarkWorktree": "unknown",
+            "builderVersion": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+            "builderCommit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+            "builderWorktree": "dirty",
+            "builderModuleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d",
+            "benchmarkChanges": "",
+            "packageSources": "",
+            "stagedInputs": "sha256:7cce542c7bd8eac3be694a499074b33ea47686a698b29d967c499302d6c35f62"
+          },
+          "buildSettings": {
+            "il2cppCompilerConfiguration": "not-applicable",
+            "il2cppCodeGeneration": "not-applicable",
+            "managedCodeVariant": "Release",
+            "managedStrippingLevel": "Disabled",
+            "incrementalGc": "enabled",
+            "burstSafetyChecks": "disabled"
+          }
+        },
+        "cases": [
+          {
+            "id": "test/managed-variant",
+            "parameters": "",
+            "unit": "operation",
+            "operationsPerInvocation": 1,
+            "kind": "batch",
+            "fixtureMode": "none",
+            "group": "",
+            "baseline": false,
+            "scope": "",
+            "nativeCode": "unavailable"
+          }
+        ],
+        "frequency": 10000000,
+        "profilerEnabled": false,
+        "jobWorkers": 23
+      },
+      "sequence": null
+    },
+    "expectedGuid": "c3137567-2656-42f8-ab5e-5bbe3acdb9e6"
+  },
+  "collector": {
+    "version": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+    "commit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+    "worktree": "dirty",
+    "moduleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d"
+  },
+  "expectedGuid": "d4b92a9e-8bc0-4795-a685-a80389696bb6"
+}

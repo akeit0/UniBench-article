@@ -1,0 +1,12 @@
+n=   100 loop%64=32  direct 0.3714  via-tail-jmp-stub 0.3689 ns/element
+n=   100 loop%64=48  direct 0.3784  via-tail-jmp-stub 0.3892 ns/element
+n=   100 loop%64= 0  direct 0.3533  via-tail-jmp-stub 0.3577 ns/element
+n=   100 loop%64=16  direct 0.3733  via-tail-jmp-stub 0.3720 ns/element
+n=  1000 loop%64=32  direct 0.2741  via-tail-jmp-stub 0.2748 ns/element
+n=  1000 loop%64=48  direct 0.2861  via-tail-jmp-stub 0.3022 ns/element
+n=  1000 loop%64= 0  direct 0.2719  via-tail-jmp-stub 0.2720 ns/element
+n=  1000 loop%64=16  direct 0.2739  via-tail-jmp-stub 0.2740 ns/element
+n=100000 loop%64=32  direct 0.2630  via-tail-jmp-stub 0.2641 ns/element
+n=100000 loop%64=48  direct 0.2751  via-tail-jmp-stub 0.2764 ns/element
+n=100000 loop%64= 0  direct 0.2629  via-tail-jmp-stub 0.2629 ns/element
+n=100000 loop%64=16  direct 0.2628  via-tail-jmp-stub 0.2628 ns/element

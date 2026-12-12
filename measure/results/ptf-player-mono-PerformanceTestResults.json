@@ -1,0 +1,383 @@
+{
+    "TestSuite": "Playmode",
+    "Date": 0,
+    "Player": {
+        "Development": true,
+        "ScreenWidth": 1920,
+        "ScreenHeight": 1080,
+        "ScreenRefreshRate": 60,
+        "Fullscreen": false,
+        "Vsync": 1,
+        "AntiAliasing": 2,
+        "Batchmode": false,
+        "RenderThreadingMode": "NativeGraphicsJobsSplitThreading",
+        "MtRendering": false,
+        "GraphicsJobs": true,
+        "GpuSkinning": false,
+        "Platform": "WindowsPlayer",
+        "ColorSpace": "Gamma",
+        "AnisotropicFiltering": "ForceEnable",
+        "BlendWeights": "Unlimited",
+        "GraphicsApi": "Direct3D12",
+        "ScriptingBackend": "Mono2x",
+        "AndroidTargetSdkVersion": "AndroidApiLevelAuto",
+        "AndroidBuildSystem": "Gradle",
+        "BuildTarget": "StandaloneWindows64",
+        "StereoRenderingPath": "MultiPass"
+    },
+    "Hardware": {
+        "OperatingSystem": "Windows 11  (10.0.26300)",
+        "DeviceModel": "MV (Thirdwave Corporation)",
+        "DeviceName": "Windows-PC",
+        "ProcessorType": "13th Gen Intel(R) Core(TM) i7-13700F",
+        "ProcessorCount": 24,
+        "GraphicsDeviceName": "NVIDIA GeForce RTX 4060",
+        "SystemMemorySizeMB": 32581
+    },
+    "Editor": {
+        "Version": "6000.3.28f1",
+        "Branch": "6000.3/respin/6000.3.28f1-21f78c3e21d1",
+        "Changeset": "8f082d2fe476",
+        "Date": 1793367586
+    },
+    "Dependencies": [
+        "com.akeit0.unibench@0.1.0",
+        "com.unity.test-framework@1.6.0",
+        "com.unity.test-framework.performance@3.2.1",
+        "com.unity.modules.jsonserialize@1.0.0",
+        "com.unity.ext.nunit@2.0.5",
+        "com.unity.modules.imgui@1.0.0"
+    ],
+    "Results": [
+        {
+            "Name": "SumBench.Tests.SumPerfTests.Foreach(1000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "Foreach",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Min": 0.0,
+                    "Max": 0.0,
+                    "Median": 0.0,
+                    "Average": 0.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 0.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0004666300000000007,
+                        0.0004671099999999996,
+                        0.00046422999999999777,
+                        0.0004656099999999981,
+                        0.0004643099999999976,
+                        0.0004655200000000008,
+                        0.00046544000000000094,
+                        0.0004664699999999982,
+                        0.0004626600000000025
+                    ],
+                    "Min": 0.0004626600000000025,
+                    "Max": 0.0004671099999999996,
+                    "Median": 0.0004655200000000008,
+                    "Average": 0.00046533111111111074,
+                    "StandardDeviation": 0.0000013192543722741913,
+                    "Sum": 0.0041879799999999969
+                }
+            ]
+        },
+        {
+            "Name": "SumBench.Tests.SumPerfTests.Foreach(100000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "Foreach",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Min": 0.0,
+                    "Max": 0.0,
+                    "Median": 0.0,
+                    "Average": 0.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 0.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0470230626450116,
+                        0.04600459396751741,
+                        0.04599721577726219,
+                        0.04596737819025523,
+                        0.04593883990719257,
+                        0.04782524361948956,
+                        0.04805359628770304,
+                        0.04672997679814389,
+                        0.04612185614849194
+                    ],
+                    "Min": 0.04593883990719257,
+                    "Max": 0.04805359628770304,
+                    "Median": 0.04612185614849194,
+                    "Average": 0.04662908481567417,
+                    "StandardDeviation": 0.0007878415276195953,
+                    "Sum": 0.41966176334106755
+                }
+            ]
+        },
+        {
+            "Name": "SumBench.Tests.SumPerfTests.ForLoop(1000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "ForLoop",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Min": 0.0,
+                    "Max": 0.0,
+                    "Median": 0.0,
+                    "Average": 0.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 0.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0005930300000000017,
+                        0.0005891799999999989,
+                        0.000589500000000001,
+                        0.0005885199999999997,
+                        0.0005996500000000026,
+                        0.0005895500000000027,
+                        0.0006001699999999971,
+                        0.0005948700000000031,
+                        0.0005973599999999976
+                    ],
+                    "Min": 0.0005885199999999997,
+                    "Max": 0.0006001699999999971,
+                    "Median": 0.0005930300000000017,
+                    "Average": 0.0005935366666666672,
+                    "StandardDeviation": 0.000004401540134492868,
+                    "Sum": 0.005341830000000005
+                }
+            ]
+        },
+        {
+            "Name": "SumBench.Tests.SumPerfTests.ForLoop(100000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "ForLoop",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "Min": 0.0,
+                    "Max": 0.0,
+                    "Median": 0.0,
+                    "Average": 0.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 0.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.06073946587537092,
+                        0.06019091988130563,
+                        0.0594893768545994,
+                        0.06129543026706236,
+                        0.06074896142433239,
+                        0.06079210682492583,
+                        0.06040961424332346,
+                        0.059836973293768528,
+                        0.05937204747774491
+                    ],
+                    "Min": 0.05937204747774491,
+                    "Max": 0.06129543026706236,
+                    "Median": 0.06040961424332346,
+                    "Average": 0.06031943290471483,
+                    "StandardDeviation": 0.0006129039867296308,
+                    "Sum": 0.5428748961424335
+                }
+            ]
+        },
+        {
+            "Name": "SumBench.Tests.SumPerfTests.Linq(1000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "Linq",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "Min": 1.0,
+                    "Max": 1.0,
+                    "Median": 1.0,
+                    "Average": 1.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 9.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.006448570000000001,
+                        0.006383390000000003,
+                        0.0063895299999999969,
+                        0.006423230000000001,
+                        0.006344400000000002,
+                        0.006317629999999997,
+                        0.006438519999999995,
+                        0.006429169999999999,
+                        0.006298630000000003
+                    ],
+                    "Min": 0.006298630000000003,
+                    "Max": 0.006448570000000001,
+                    "Median": 0.0063895299999999969,
+                    "Average": 0.006385896666666667,
+                    "StandardDeviation": 0.000051619104775050976,
+                    "Sum": 0.05747307
+                }
+            ]
+        },
+        {
+            "Name": "SumBench.Tests.SumPerfTests.Linq(100000)",
+            "ClassName": "SumBench.Tests.SumPerfTests",
+            "MethodName": "Linq",
+            "Version": "1",
+            "Categories": [
+                "Performance"
+            ],
+            "SampleGroups": [
+                {
+                    "Name": "Time.GC()",
+                    "Unit": 8,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        1.0
+                    ],
+                    "Min": 1.0,
+                    "Max": 1.0,
+                    "Median": 1.0,
+                    "Average": 1.0,
+                    "StandardDeviation": 0.0,
+                    "Sum": 9.0
+                },
+                {
+                    "Name": "Time",
+                    "Unit": 2,
+                    "IncreaseIsBetter": false,
+                    "Samples": [
+                        0.621208176100629,
+                        0.6211094339622644,
+                        0.6228238993710692,
+                        0.6267044025157234,
+                        0.6177597484276729,
+                        0.614994339622642,
+                        0.6194069182389934,
+                        0.6170308176100627,
+                        0.6204830188679243
+                    ],
+                    "Min": 0.614994339622642,
+                    "Max": 0.6267044025157234,
+                    "Median": 0.6204830188679243,
+                    "Average": 0.6201689727463313,
+                    "StandardDeviation": 0.003246082220564475,
+                    "Sum": 5.581520754716982
+                }
+            ]
+        }
+    ]
+}

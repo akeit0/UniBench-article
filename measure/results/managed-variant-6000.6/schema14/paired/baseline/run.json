@@ -1,0 +1,48 @@
+{
+  "type": "steady-state-run",
+  "schema": 14,
+  "metric": "steady-state-batch-ns-per-operation",
+  "executable": "C:\\Users\\user\\UniBench\\artifacts\\managed-variant-gbfhsdo5\\Release\\build-win-x64-mono-16a0e5592591449a850f8307b619f6f2\\player\\Benchmark.exe",
+  "hostOs": "Microsoft Windows 10.0.26300",
+  "hostArchitecture": "X64",
+  "startedUtc": "2026-12-11T09:26:30.8945948\u002B00:00",
+  "caseId": "test/managed-variant",
+  "profile": {
+    "targetMs": 2,
+    "warmupBatches": 8,
+    "warmupMs": 10,
+    "measuredBatches": 3,
+    "trackedMemory": false,
+    "warmupFrames": 120,
+    "frames": 600,
+    "operations": 10
+  },
+  "launches": 6,
+  "timeoutSeconds": 60,
+  "headless": true,
+  "tool": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+  "cooldownMs": 0,
+  "affinity": "all",
+  "pairing": {
+    "experiment": "4bb82ac4-abac-4f52-8ba2-37046a57532d",
+    "arm": "baseline",
+    "seed": 17,
+    "order": "BAABAB",
+    "gate": {
+      "thresholdPercent": 5,
+      "confidence": 0.8,
+      "familySize": 1,
+      "allowChange": "managedCodeVariant"
+    },
+    "suite": null,
+    "suiteCaseCount": null
+  },
+  "allocations": null,
+  "collector": {
+    "version": "0.1.0\u002Bcc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+    "commit": "cc78d44f1ac0de33dcb7c3f7000545eb496fa363",
+    "worktree": "dirty",
+    "moduleId": "e4dca3a9-9a86-41e7-b5f6-279cf966094d"
+  },
+  "expectedGuid": "d4b92a9e-8bc0-4795-a685-a80389696bb6"
+}

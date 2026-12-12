@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "suite": false,
+  "baselineRevision": null,
+  "candidateRevision": null,
+  "settings": {
+    "blocks": 16,
+    "timeoutSeconds": 60,
+    "cooldownMs": 0,
+    "headless": false,
+    "affinity": "unavailable",
+    "profile": {
+      "targetMs": 10,
+      "warmupBatches": 8,
+      "warmupMs": 500,
+      "measuredBatches": 20,
+      "trackedMemory": false,
+      "warmupFrames": 120,
+      "frames": 600,
+      "operations": 10
+    },
+    "gate": {
+      "thresholdPercent": 5,
+      "confidence": 0.95,
+      "familySize": 1,
+      "allowChange": "",
+      "method": "sign"
+    }
+  },
+  "cases": [
+    {
+      "id": "Sum.ForLoop(Length=100000)",
+      "seed": 1414,
+      "order": "BAABAABBBBBAAAAB",
+      "baseline": {
+        "build": {
+          "buildGuid": "be448751d6ac4944a0a780e0d457e02e",
+          "unity": "6000.6.11f1",
+          "backend": "il2cpp",
+          "platform": "IPhonePlayer",
+          "development": false,
+          "scripts": "release",
+          "burst": "enabled",
+          "settings": {
+            "il2cppCompilerConfiguration": "Release",
+            "il2cppCodeGeneration": "OptimizeSpeed",
+            "managedStrippingLevel": "Minimal",
+            "incrementalGc": "enabled",
+            "burstSafetyChecks": "disabled"
+          }
+        },
+        "work": {
+          "parameters": "Length=100000",
+          "kind": "batch",
+          "scope": "",
+          "unit": "element",
+          "operationsPerInvocation": 100000,
+          "fixtureMode": "per-launch",
+          "inputId": "",
+          "validationRule": "",
+          "profilerEnabled": false,
+          "jobWorkers": 5,
+          "simulatedDeltaTime": null,
+          "completion": null,
+          "loadingPriority": null
+        }
+      },
+      "candidate": {
+        "build": {
+          "buildGuid": "be448751d6ac4944a0a780e0d457e02e",
+          "unity": "6000.6.11f1",
+          "backend": "il2cpp",
+          "platform": "IPhonePlayer",
+          "development": false,
+          "scripts": "release",
+          "burst": "enabled",
+          "settings": {
+            "il2cppCompilerConfiguration": "Release",
+            "il2cppCodeGeneration": "OptimizeSpeed",
+            "managedStrippingLevel": "Minimal",
+            "incrementalGc": "enabled",
+            "burstSafetyChecks": "disabled"
+          }
+        },
+        "work": {
+          "parameters": "Length=100000",
+          "kind": "batch",
+          "scope": "",
+          "unit": "element",
+          "operationsPerInvocation": 100000,
+          "fixtureMode": "per-launch",
+          "inputId": "",
+          "validationRule": "",
+          "profilerEnabled": false,
+          "jobWorkers": 5,
+          "simulatedDeltaTime": null,
+          "completion": null,
+          "loadingPriority": null
+        }
+      }
+    }
+  ]
+}

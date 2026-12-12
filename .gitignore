@@ -1,0 +1,16 @@
+artifacts/
+**/Library/
+**/Temp/
+**/Logs/
+**/UserSettings/
+**/obj/
+**/bin/
+**/__pycache__/
+**/BenchmarkDotNet.Artifacts/
+*.log
+*.exe
+*.pdb
+*.dll
+measure/SumProject/Packages/packages-lock.json
+measure/SumProject/ProjectSettings/*
+!measure/SumProject/ProjectSettings/ProjectVersion.txt
